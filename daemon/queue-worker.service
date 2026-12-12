@@ -1,0 +1,13 @@
+[Unit]
+Description=Queue worker (e-mail and SMS)
+After=network-online.target
+
+[Service]
+Type=idle
+Restart=on-failure
+User=queueworker
+WorkingDirectory=/opt/queue-worker
+ExecStart=/usr/local/bin/pipenv run python worker.py
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,12 @@
+services:
+  azurite:
+    image: mcr.microsoft.com/azure-storage/azurite
+    command: azurite-queue --queueHost 0.0.0.0 --skipApiVersionCheck --disableTelemetry
+    ports:
+      - "10001:10001"
+
+  mailpit:
+    image: axllent/mailpit
+    ports:
+      - "1025:1025" # SMTP
+      - "8025:8025" # web UI

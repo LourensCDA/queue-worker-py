@@ -1,0 +1,31 @@
+[
+  {
+    "channel": "email",
+    "to": "jane.doe@example.com",
+    "subject": "Welcome",
+    "body": "<h1>Welcome</h1><p>Thanks for signing up.</p>"
+  },
+  {
+    "channel": "sms",
+    "cell_no": "27000000001",
+    "msg": "Your appointment is tomorrow at 10:00."
+  },
+  {
+    "channel": "sms",
+    "id": "order-1001-shipped",
+    "cell_no": "27000000002",
+    "msg": "Order 1001 has shipped."
+  },
+  {
+    "channel": "sms",
+    "id": "order-1001-shipped",
+    "cell_no": "27000000002",
+    "msg": "Order 1001 has shipped. (same id: sent only once)"
+  },
+  {
+    "channel": "email",
+    "to": "not-an-email",
+    "subject": "Broken",
+    "body": "This one fails validation and goes to emails-poison"
+  }
+]

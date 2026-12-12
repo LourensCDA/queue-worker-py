@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.env
+.venv/
+.pytest_cache/
+temp/*
+!temp/.gitkeep
+logs/*
+!logs/.gitkeep
+test-results.txt
+__azurite*
+__blobstorage__/
+__queuestorage__/
